@@ -1,3 +1,8 @@
-Hello I am I sidebar
+## Contents
 
-# Head 1 ouyea
+- [Syntax](./Syntax.md)
+- [Data types](./DataTypes.md)
+- [Functions](./Functions.md)
+- [Operators](./Operators.md)
+- [Statements](./Statements.md)
+- [Classes](./Classes.md)
