@@ -17,3 +17,4 @@ The paradigm of TypeScript is object-oriented programming. It supports classes, 
 - [Operators](./Operators.md)
 - [Statements](./Statements.md)
 - [Classes](./Classes.md)
+- [Visual Studio Code](./vscode.md)
